@@ -36,7 +36,14 @@
       se queda a la vista (position: sticky dentro del contenedor). Necesita
       fondo opaco para tapar las celdas que pasan por debajo.
    --------------------------------------------------------------------- */
-
+   tbody th[scope="row"] {
+   position: sticky;
+   left: 0;
+   background-color: var(--superficie);
+   }
+   tbody tr:nth-child(even) th[scope="row"] {
+   background-color: var(--fila);
+   }
 
 /* ---------------------------------------------------------------------
    5. Números y estados
